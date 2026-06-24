@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INTERNAL — Instant Sourcing Limited — Space Quests</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; font-weight: 400; background: #fefce8; color: #0d0914; font-size: 15px; line-height: 1.6; }
+    .internal-banner { background: #dc2626; color: #fff; text-align: center; padding: 10px; font-weight: 600; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; }
+    header { background: #0d0914; color: #fff; padding: 32px 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    .logo { display: flex; align-items: center; gap: 12px; }
+    .logo-icon { width: 36px; height: 36px; background: #f59e0b; display: flex; align-items: center; justify-content: center; }
+    .logo-wordmark { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: 18px; }
+    .logo-wordmark span { color: #f59e0b; }
+    .header-meta { text-align: right; font-size: 13px; color: rgba(255,255,255,0.6); }
+    .header-meta strong { display: block; color: #fff; font-size: 16px; margin-bottom: 2px; }
+    .divider { display: flex; align-items: center; margin: 28px 0; }
+    .divider::before, .divider::after { content: ''; flex: 1; height: 1px; background: #d97706; }
+    .divider-dot { width: 8px; height: 8px; background: #7c3aed; margin: 0 12px; flex-shrink: 0; }
+    .container { max-width: 820px; margin: 0 auto; padding: 40px 32px; }
+    h2 { font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 15px; color: #7c3aed; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 16px; }
+    h3 { font-weight: 600; font-size: 14px; color: #0d0914; margin-bottom: 8px; margin-top: 20px; }
+    .verdict-box { background: #0d0914; color: #fff; padding: 24px 28px; margin-bottom: 28px; display: flex; align-items: center; gap: 20px; }
+    .verdict-label { font-family: 'Orbitron', sans-serif; font-weight: 900; font-size: 28px; color: #f59e0b; flex-shrink: 0; }
+    .verdict-reason { font-size: 14px; color: rgba(255,255,255,0.85); line-height: 1.5; }
+    .gate-table, .rag-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+    .gate-table th, .rag-table th { background: #0d0914; color: #fff; padding: 10px 14px; text-align: left; font-size: 13px; font-weight: 500; }
+    .gate-table td, .rag-table td { padding: 10px 14px; border-bottom: 1px solid #e5e0d0; font-size: 13px; vertical-align: top; }
+    .gate-table tr:last-child td, .rag-table tr:last-child td { border-bottom: none; }
+    .badge { display: inline-block; padding: 3px 10px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+    .badge-pass { background: #dcfce7; color: #166534; }
+    .badge-none { background: #f3f4f6; color: #374151; }
+    .badge-red { background: #fee2e2; color: #991b1b; }
+    .badge-amber { background: #fef9c3; color: #854d0e; }
+    .badge-green { background: #dcfce7; color: #166534; }
+    .commercial-box { background: #0d0914; color: #fff; padding: 24px 28px; margin-bottom: 24px; }
+    .commercial-box h3 { color: #f59e0b; margin-top: 0; }
+    .commercial-row { display: flex; justify-content: space-between; align-items: baseline; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.1); font-size: 13px; }
+    .commercial-row:last-child { border-bottom: none; }
+    .commercial-row .label { color: rgba(255,255,255,0.7); }
+    .commercial-row .value { font-weight: 600; color: #fff; }
+    .total-row .value { color: #f59e0b !important; font-size: 15px; }
+    .note-list { list-style: none; padding: 0; }
+    .note-list li { padding: 8px 0 8px 20px; border-bottom: 1px solid #e5e0d0; font-size: 13px; position: relative; }
+    .note-list li::before { content: '\2192'; position: absolute; left: 0; color: #d97706; }
+    .note-list li:last-child { border-bottom: none; }
+    .b2b-flag { background: #fef9c3; border-left: 3px solid #d97706; padding: 14px 18px; margin-bottom: 24px; font-size: 13px; }
+    .b2b-flag strong { color: #854d0e; }
+    section { margin-bottom: 40px; }
+    p { font-size: 13px; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+<div class="internal-banner">INTERNAL — DO NOT SHARE WITH CLIENT</div>
+<header>
+  <div class="logo">
+    <div class="logo-icon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0d0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2s-4 4-4 10l4 2 4-2c0-6-4-10-4-10z"/><path d="M8 17l-2 3h12l-2-3"/><line x1="12" y1="8" x2="12" y2="12"/>
+      </svg>
+    </div>
+    <div class="logo-wordmark">Space<span>Quests</span></div>
+  </div>
+  <div class="header-meta">
+    <strong>Instant Sourcing Limited</strong>
+    Internal Scorecard &mdash; June 2026
+  </div>
+</header>
+<div class="container">
+
+  <section>
+    <h2>Section 1 &mdash; Should I Take This Customer?</h2>
+    <div class="divider"><div class="divider-dot"></div></div>
+    <div class="verdict-box">
+      <div class="verdict-label">GO</div>
+      <div class="verdict-reason">Active limited company, 18 years trading, clean director history. Warm lead via Carl's network. Website is currently a placeholder page — clear gap, clear opportunity. Note: B2B business (promotional merchandise), not a typical consumer trade. Brief will differ from standard Space Quests template.</div>
+    </div>
+    <table class="gate-table">
+      <thead><tr><th>Gate</th><th>Result</th><th>Detail</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Gate 1 — Legitimacy</strong></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>INSTANT SOURCING LIMITED (06541625). Active. Incorporated 20 March 2008. SIC 82990. Accounts filed to March 2025, all current. Both directors identity-verified with Companies House (Nov 2025). No dissolved or struck-off companies in Stephen's history.</td>
+        </tr>
+        <tr>
+          <td><strong>Gate 2 — Decision Maker</strong></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>Stephen James Smith — active director since August 2008. LinkedIn confirms: Promotional Products Specialist, Instant Sourcing Limited. Carl has direct contact. Right person confirmed.</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="b2b-flag">
+      <strong>B2B note:</strong> Instant Sourcing sells promotional merchandise to companies across pharma, IT, finance, and marketing. Their site needs to speak to procurement managers and marketing teams, not consumers. Testimonials on the current site are from named individuals at real organisations — a strong asset to carry forward and place externally.
+    </div>
+  </section>
+
+  <section>
+    <h2>Section 2 &mdash; Commercial Fit</h2>
+    <div class="divider"><div class="divider-dot"></div></div>
+    <h3>RAG Summary</h3>
+    <table class="rag-table">
+      <thead><tr><th>Area</th><th>Rating</th><th>Summary</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Website</strong></td>
+          <td><span class="badge badge-red">RED</span></td>
+          <td>PLACEHOLDER — live site currently shows "Our website is currently being refreshed." No services, no about page, no testimonials visible. A 2026 product catalogue link and contact details (0344 number + email) only. The business asset is effectively absent. Old cached content exists but is not the live page.</td>
+        </tr>
+        <tr>
+          <td><strong>Google Business Profile</strong></td>
+          <td><span class="badge badge-none">NONE</span></td>
+          <td>No GBP found. Less critical for B2B than consumer trades but valuable for branded search when prospects Google the company name after a referral.</td>
+        </tr>
+        <tr>
+          <td><strong>Social Media</strong></td>
+          <td><span class="badge badge-amber">AMBER</span></td>
+          <td>LinkedIn present (uk.linkedin.com/in/instantsourcing) — personal profile, Stephen Smith as Promotional Products Specialist. Right platform for B2B. Activity level unclear. No Facebook or Instagram (confirmed none).</td>
+        </tr>
+        <tr>
+          <td><strong>Reviews</strong></td>
+          <td><span class="badge badge-amber">AMBER</span></td>
+          <td>No external reviews on Trustpilot, Yell, or Google. Old cached version of the site contained testimonials but these are not on the current live page — existence and ownership of that content to be confirmed at intake.</td>
+        </tr>
+        <tr>
+          <td><strong>Local Search Visibility</strong></td>
+          <td><span class="badge badge-red">RED</span></td>
+          <td>Invisible in local search. No GBP, no Yell listing, not appearing for "promotional merchandise Camberley/Surrey". One PCIAW industry directory listing at Sandhurst address — not consumer-facing. 100% reliant on word of mouth.</td>
+        </tr>
+        <tr>
+          <td><strong>Email</strong></td>
+          <td><span class="badge badge-green">GREEN</span></td>
+          <td>stephen@instantsourcing.co.uk — domain email in place. No action needed.</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="commercial-box">
+      <h3>Commercial Summary</h3>
+      <div class="commercial-row"><span class="label">Work level</span><span class="value">Medium — full website rebuild, 2&ndash;3 meaningful gaps</span></div>
+      <div class="commercial-row"><span class="label">Recommended package</span><span class="value">Professional &mdash; &pound;849</span></div>
+      <div class="commercial-row"><span class="label">Rationale</span><span class="value">Full site rebuild + brand modernisation + GBP for branded search</span></div>
+      <div class="commercial-row"><span class="label">Obvious extras</span><span class="value">Accreditations / trust badges (PCIAW, sector credentials) &mdash; &pound;75&ndash;&pound;125</span></div>
+      <div class="commercial-row"><span class="label">Care Plan</span><span class="value">&pound;39/month &mdash; position at handover</span></div>
+      <div class="commercial-row"><span class="label">Build fee</span><span class="value">&pound;849</span></div>
+      <div class="commercial-row"><span class="label">Care Plan &times; 12</span><span class="value">&pound;468</span></div>
+      <div class="commercial-row total-row"><span class="label">Estimated Year 1 total</span><span class="value">&pound;1,317</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Section 3 &mdash; Notes</h2>
+    <div class="divider"><div class="divider-dot"></div></div>
+    <h3>Route in</h3>
+    <p>Warm — person in Carl's network. Early-stage conversation. No cold outreach needed.</p>
+    <h3>Key conversation angles</h3>
+    <ul class="note-list">
+      <li>Your website is currently a placeholder — "being refreshed." Anyone who finds it right now hits a dead end. If you've been trading 18 years, you deserve a site that's actually working for you.</li>
+      <li>When a warm prospect Googles you after a referral, they find a dated site showing a Richmond address. That first impression matters more than you think.</li>
+      <li>You're invisible in search. Anyone who isn't a direct referral can't find you. You're leaving work on the table.</li>
+      <li>18 years of reputation — a proper online presence means warm referrals convert faster, and new clients can find you without a warm intro.</li>
+    </ul>
+    <h3>Things to watch out for</h3>
+    <ul class="note-list">
+      <li>B2B brief — don't default to the local trades template. Focus on credentials, client sectors, and B2B buyer confidence.</li>
+      <li>Two directors: Stephen and Sarah Adams Smith. Stephen is the contact but Sarah is also active. Understand the dynamic before proposing.</li>
+      <li>18 years of brand equity — listen before pitching. Stephen will have strong views on tone and presentation.</li>
+      <li>Phone on the website is 0344 — clarify at intake which number to use on the new site.</li>
+      <li>Email already sorted — don't pitch it as a deliverable.</li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>
